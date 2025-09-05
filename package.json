@@ -1,0 +1,16 @@
+{
+  "name": "bnsp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "kasir.js",
+  "scripts": {
+  "test": "jest --verbose"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
